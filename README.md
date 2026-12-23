@@ -40,6 +40,13 @@ Replaces the shared Excel file: sales enter orders, the warehouse picks and ship
 **[Live demo](https://vita-harahus.github.io/orderflow/)** · [Code](https://github.com/vita-harahus/orderflow)
 React · TypeScript · Supabase · Claude API
 
+### Agent Control Room — a control panel for AI agents (in progress)
+
+A web panel where a small-business owner watches their AI agents and approves what they can't do alone: risk-based approvals with undo, spend limits, pausing an agent, run history with step traces. Self-initiated concept project; all data is synthetic, and the research behind it was AI-simulated.
+
+[Code](./agent-control-room) · Demo mode runs without any account; a live demo is next.
+React · TypeScript · Vite · Supabase (row-level security)
+
 ---
 
 ## Also
@@ -50,4 +57,4 @@ React · TypeScript · Supabase · Claude API
 
 ## Tools
 
-Figma · Webflow · Framer · GSAP · React · TypeScript · Node.js · Claude Code · MCP · Cursor · Lovable · v0
+Figma · Webflow · Framer · React · TypeScript · Node.js · Claude Code · MCP · Cursor · Lovable · v0
